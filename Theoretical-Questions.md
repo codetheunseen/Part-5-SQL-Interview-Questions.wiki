@@ -93,8 +93,8 @@ DBMS has no relationships (e.g., XML, file systems). RDBMS uses tables with cons
 
 ***
 
-### 13.What is indexing and how do clustered indexes work?
-Indexing improves search speed. A clustered index sorts data physically in a table and each table can have only one.
+### 13.What is Indexing, and how it's different from partitioning?
+![image](https://github.com/user-attachments/assets/445c89ef-adf6-480d-8641-42c1a34ce920)
 
 ***
 
